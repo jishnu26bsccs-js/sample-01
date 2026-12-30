@@ -81,3 +81,24 @@ Generated Flutter build files and local development settings are excluded
 through .gitignore. Only source files and required project assets should
 be committed to the repository.
 
+
+## Main Application Features
+
+### Guard Operations
+- Patrol round progress monitoring.
+- Checkpoint scanning interface.
+- Incident reporting.
+- Patrol history tracking.
+
+### Supervisor Operations
+- Guard activity dashboard.
+- Checkpoint management.
+- Schedule management.
+- Missed checkpoint alerts.
+
+### Offline Support
+- Local SQLite persistence.
+- Offline operation support.
+- Local event history.
+- Data synchronization queue.
+
