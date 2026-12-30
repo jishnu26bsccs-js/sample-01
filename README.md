@@ -65,3 +65,19 @@ Copy `Source-Code/build/app/outputs/flutter-apk/app-release.apk` to `apk/Securit
 
 No passwords, API keys, real site details, incident photos, or generated build output are stored
 in the source or Git. `android/local.properties`, `.dart_tool/`, and `build/` are git-ignored.
+
+## Project Structure
+
+- Source-Code/lib/models/ - Application data models.
+- Source-Code/lib/screens/ - Flutter application screens.
+- Source-Code/lib/services/ - Application services and business logic.
+- Source-Code/lib/state/ - Application state management.
+- Source-Code/lib/widgets/ - Reusable interface components.
+- Source-Code/test/ - Automated tests.
+
+## Repository Maintenance
+
+Generated Flutter build files and local development settings are excluded
+through .gitignore. Only source files and required project assets should
+be committed to the repository.
+
