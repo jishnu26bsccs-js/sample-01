@@ -102,3 +102,15 @@ be committed to the repository.
 - Local event history.
 - Data synchronization queue.
 
+
+## Technology Stack
+
+- Flutter for cross-platform application development.
+- Dart for application logic.
+- Material Design 3 for the user interface.
+- SQLite for local data persistence.
+- Provider for state management.
+- QR scanning for checkpoint identification.
+- NFC integration for supported checkpoint tags.
+- Local notifications for patrol reminders.
+
